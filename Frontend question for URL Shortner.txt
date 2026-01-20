@@ -1,0 +1,8 @@
+Create a HTML,CSS, JS based webpage containig : 
+
+1. Div tag containing a text field and a button.
+
+2. A text field, that will be used to take input as the long url.
+3. A button that will be submitting the contents from the text field to the form which is present outside the div tag.
+4. Make the div tag and other things inside this HTML webpage interactive by using proper styling.
+5. Use event handlers like hovering ,clickable, etc., for more interactive web UI elements in the frontend side of the webpage.
